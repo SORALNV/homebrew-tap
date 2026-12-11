@@ -1,11 +1,11 @@
 cask "papertree" do
   desc "AI paper-reading platform: reading tree, branching questions, multi-provider AI"
   homepage "https://github.com/SORALNV/PaperTree"
-  version "0.1.2"
+  version "0.1.3"
   # Apple Silicon only for now (aarch64 build). Intel: install rustup + both
   # targets and build with `tauri build --target universal-apple-darwin`.
-  url "https://github.com/SORALNV/PaperTree/releases/download/v0.1.2/PaperTree_0.1.2_aarch64.dmg"
-  sha256 "e68241593101cec56a85c8a1c1f9d1396bb2256a5330361d072159cc5b7861e8"
+  url "https://github.com/SORALNV/PaperTree/releases/download/v0.1.3/PaperTree_0.1.3_aarch64.dmg"
+  sha256 "26bdfdd2eaf3fb60ee488fc5db6155825400c7fc3eb940707ad3726b04ff95ff"
 
   # NOTE: PaperTree releases are private-repo assets. GitHub refuses token
   # authentication on direct download URLs, so `brew install` fails with 404
