@@ -10,7 +10,7 @@ cask "papertree" do
   # NOTE: PaperTree releases are private-repo assets. GitHub refuses token
   # authentication on direct download URLs, so `brew install` fails with 404
   # while the repository stays private. Private-repo install path (works):
-  #   gh release download v0.1.1 -R SORALNV/PaperTree -p '*aarch64.dmg' -O ~/Downloads
+  #   gh release download v0.1.1 -R SORALNV/PaperTree -p '*aarch64.dmg' -D ~/Downloads --clobber
   # Once the repository is made public, this cask installs/updates normally.
   app "PaperTree.app"
 

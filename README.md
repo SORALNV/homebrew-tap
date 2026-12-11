@@ -12,7 +12,7 @@ brew tap SORALNV/tap
 # PaperTree (リポジトリはprivate。brewはprivateの成果物ダウンロードに対応しない
 # ため、インストールは gh 経由が確実):
 #   gh auth login   # 初回のみ
-#   gh release download -R SORALNV/PaperTree -p '*aarch64.dmg' -O ~/Downloads
+#   gh release download -R SORALNV/PaperTree -p '*aarch64.dmg' -D ~/Downloads --clobber
 # リポジトリをpublicにすれば brew install --cask SORALNV/tap/papertree が使える
 brew trust soralnv/tap        # Homebrew 7系で必須 (サードパーティtapの明示的信頼)
 brew install SORALNV/tap/myvnc      # GUI/CLIが自動判別されるFormula
