@@ -9,9 +9,11 @@ SORALNV の自作アプリ配布用 Homebrew Tap。**GitHub Releases + Tap の�
 ```bash
 # 初回インストール
 brew tap SORALNV/tap
-# PaperTreeはプライベートリポジトリから配布されるため、GitHubトークンが必要:
-#   export HOMEBREW_GITHUB_API_TOKEN=$(gh auth token)
-#   brew install --cask SORALNV/tap/papertree
+# PaperTree (リポジトリはprivate。brewはprivateの成果物ダウンロードに対応しない
+# ため、インストールは gh 経由が確実):
+#   gh auth login   # 初回のみ
+#   gh release download -R SORALNV/PaperTree -p '*aarch64.dmg' -O ~/Downloads
+# リポジトリをpublicにすれば brew install --cask SORALNV/tap/papertree が使える
 brew trust soralnv/tap        # Homebrew 7系で必須 (サードパーティtapの明示的信頼)
 brew install SORALNV/tap/myvnc      # GUI/CLIが自動判別されるFormula
 brew install SORALNV/tap/disk-smi

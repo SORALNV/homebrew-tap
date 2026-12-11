@@ -4,11 +4,14 @@ cask "papertree" do
   version "0.1.1"
   # Apple Silicon only for now (aarch64 build). Intel: install rustup + both
   # targets and build with `tauri build --target universal-apple-darwin`.
-  url "https://github.com/SORALNV/PaperTree/releases/download/v0.1.0/PaperTree_0.1.0_aarch64.dmg"
+  url "https://github.com/SORALNV/PaperTree/releases/download/v0.1.1/PaperTree_0.1.1_aarch64.dmg"
   sha256 "65837c1299d277a9a95d5218f409435cfd91d1979426b65dc8fd6701d363ef41"
 
-  # The PaperTree repo is private: export a GitHub token before installing.
-  #   export HOMEBREW_GITHUB_API_TOKEN=$(gh auth token)
+  # NOTE: PaperTree releases are private-repo assets. GitHub refuses token
+  # authentication on direct download URLs, so `brew install` fails with 404
+  # while the repository stays private. Private-repo install path (works):
+  #   gh release download v0.1.1 -R SORALNV/PaperTree -p '*aarch64.dmg' -O ~/Downloads
+  # Once the repository is made public, this cask installs/updates normally.
   app "PaperTree.app"
 
   zap trash: [
